@@ -1,0 +1,37 @@
+{
+  "source_fps": 30,
+  "source_frames": 1810,
+  "boundaries": [0, 71, 157, 201, 267, 332, 386, 441, 489, 538, 601, 664, 728, 794, 843, 897, 966, 1049, 1114, 1176, 1256, 1344, 1389, 1430, 1510, 1584, 1660, 1735, 1810],
+  "roles": [
+    "标志性环境开篇", "水域或第二种地貌", "纵深空间", "光影与地貌", "自然纹理特写", "风的可见载体", "沉静的核心意象",
+    "环境转入生灵", "动物或生命活动", "水域与倒影", "环境中的人类痕迹", "交通连接", "道路与远方",
+    "人文地标开场", "迎客动作细节", "人与人互动", "食物或手艺步骤一", "同一工序步骤二", "工序完成",
+    "街市细节", "街市空间", "共同参与的活动", "音乐或动作细节", "人物反应与笑脸",
+    "回到开阔环境", "人与环境", "空间纹理俯视", "安静终景与后期片尾"
+  ],
+  "narration_by_shot": [1, 1, null, 6, 6, 6, null, 7, 7, 7, null, null, null, 2, 2, 2, 3, 3, 3, 4, 4, 5, 5, 5, 8, 8, 8, null],
+  "narration": [
+    {"id": 1, "start_frame": 6, "end_frame": 157},
+    {"id": 6, "start_frame": 225, "end_frame": 386},
+    {"id": 7, "start_frame": 480, "end_frame": 601},
+    {"id": 2, "start_frame": 800, "end_frame": 966},
+    {"id": 3, "start_frame": 972, "end_frame": 1176},
+    {"id": 4, "start_frame": 1182, "end_frame": 1344},
+    {"id": 5, "start_frame": 1351, "end_frame": 1510},
+    {"id": 8, "start_frame": 1516, "end_frame": 1735}
+  ],
+  "acts": [
+    {"name": "天地/环境", "start_frame": 0, "end_frame": 794},
+    {"name": "人文/生活", "start_frame": 794, "end_frame": 1510},
+    {"name": "收尾", "start_frame": 1510, "end_frame": 1810}
+  ],
+  "music": [
+    {"name": "开篇", "start_frame": 0, "end_frame": 157},
+    {"name": "环境展开", "start_frame": 157, "end_frame": 430},
+    {"name": "环境高潮", "start_frame": 430, "end_frame": 794},
+    {"name": "人文前半", "start_frame": 794, "end_frame": 1176},
+    {"name": "人文后半", "start_frame": 1176, "end_frame": 1510},
+    {"name": "收尾", "start_frame": 1510, "end_frame": 1810}
+  ],
+  "music_harmonics_frame": 1659
+}

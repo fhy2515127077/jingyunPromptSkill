@@ -1,0 +1,4 @@
+interface:
+  display_name: "纯代码卡点视频提示词"
+  short_description: "输入主体，生成沿用 61 秒模板结构、11 种风格与逐帧渲染规范的完整制作提示词"
+  default_prompt: "用 $code-video-style-prompt 围绕我提供的主体生成一份完整的纯代码卡点视频制作提示词。"

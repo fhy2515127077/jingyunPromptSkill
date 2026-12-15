@@ -1,0 +1,4 @@
+interface:
+  display_name: "Muse 60秒纪录片提示词"
+  short_description: "按三幕、28镜与双语旁白模板生成可复现的 Muse 60秒纪录片脚本"
+  default_prompt: "使用 $muse-60s-film-script，为云南生成一份完整的 Muse 60 秒纪录片制作提示词，包含28镜、8句双语旁白、字幕、音乐和剪辑规范。"

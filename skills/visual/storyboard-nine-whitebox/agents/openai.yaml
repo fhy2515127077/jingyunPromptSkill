@@ -1,0 +1,4 @@
+interface:
+  display_name: "故事板九宫格 3.0 · 白膜版"
+  short_description: "把一句话想法或完整剧本转成可复制的三乘三九宫格白膜故事板生图提示词"
+  default_prompt: "使用 $storyboard-nine-whitebox，把我的想法或剧本转成一套九宫格白膜故事板提示词："

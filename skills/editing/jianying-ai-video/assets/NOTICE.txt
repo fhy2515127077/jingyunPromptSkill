@@ -1,0 +1,4 @@
+title-tehei.otf — Source Han Sans CN Heavy
+Copyright © 2014 Adobe Systems Incorporated. All Rights Reserved.
+Distributed unmodified under the Apache License, Version 2.0.
+See LICENSE-APACHE-2.0.txt in this directory.

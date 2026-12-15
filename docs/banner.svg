@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 352" width="1280" height="352" role="img" aria-labelledby="title">
+  <title id="title">Jingyun — Prompt &amp; Skill Library</title>
+  <defs>
+    <linearGradient id="sky" x2="0.92" y2="0.46"><stop stop-color="#101422"/><stop offset=".42" stop-color="#16213c"/><stop offset=".83" stop-color="#546ca3"/><stop offset="1" stop-color="#8e96bb"/></linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff0b3"/><stop offset="1" stop-color="#ff7351"/></linearGradient>
+    <pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse"><path stroke="#181b2d" stroke-width="1" d="M0 1h5"/></pattern>
+  </defs>
+  <rect width="1280" height="352" fill="url(#sky)"/>
+  <circle cx="972" cy="163" r="110" fill="url(#sun)"/>
+  <path fill="#394c7e" d="M460 262 579 232 640 226 690 200 712 204 763 172 789 177 835 149 851 150 868 136 917 162 943 160 993 182 1071 143 1112 154 1167 135 1280 162V352H460Z"/>
+  <path fill="#26355a" d="M394 298 563 257 629 259 683 232 726 236 767 214 803 217 849 197 923 216 1011 190 1038 193 1109 153 1152 155 1205 126 1230 129 1280 96V352H394Z"/>
+  <path fill="#172442" d="M510 337 657 302 707 275 747 274 810 250 871 244 904 232 954 247 1034 216 1084 215 1140 184 1193 181 1225 150 1280 132V352H510Z"/>
+  <path fill="#0e152a" d="M0 352V331L391 308 505 290 598 268 648 261 703 270 732 266 828 289 882 293 990 317 1126 261 1172 266 1240 228 1280 229V352Z"/>
+  <path fill="#8599c7" d="M803 276Q917 272 967 263Q961 256 913 255Q850 249 1018 241Q888 250 972 252Q1036 260 996 267L849 286Z"/>
+  <path fill="#ffb883" d="M905 273 988 259 977 265 914 275Z"/>
+  <path fill="none" stroke="#161e34" stroke-width="2.3" d="M754 106q9 -4 16 3q4 -10 15 -10m12 -17q7 -1 12 3q4 -7 11 -7m-84 54q5 -2 9 1q3 -6 8 -6"/>
+  <rect width="1280" height="352" fill="url(#grain)" opacity=".12"/>
+  <path fill="none" stroke="#fff4d9" opacity=".8" stroke-width="2" d="M28 54V28H54M1226 28H1252V54M28 298V324H54M1226 324H1252V298"/>
+  <g fill="#fff4e3" font-family="Arial,Helvetica,sans-serif"><circle cx="84" cy="78" r="7" fill="#ff835d"/><text x="105" y="84" letter-spacing="4" font-size="16" font-weight="bold">CREATIVE ARCHIVE</text>
+    <text x="69" y="207" font-size="130" letter-spacing="-7" font-weight="bold">Jingyun<tspan fill="#ff8664">.</tspan></text>
+    <text x="80" y="276" font-size="25" letter-spacing="5">PROMPT &amp; SKILL LIBRARY</text>
+    <text x="1200" y="307" text-anchor="end" font-size="16" font-family="monospace" letter-spacing="3">00:01:00:00</text>
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 短视频剪辑"
+  short_description: "按固定版式制作 AI 资讯、教程与资源引流视频，含文案、剪映配音和剪辑"
+  default_prompt: "使用 $jianying-ai-video，根据我的主题和素材，先给大标题、小标题及口播稿，确认后用剪映完成视频。"
